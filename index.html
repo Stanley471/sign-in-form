@@ -8,24 +8,40 @@
 </head>
 <body>
     
+
+    <!-- heading -->
+        <div class="heading">
+            <h1>Welcome back!</h1>
+            <p>Enter your Credentials to access your account</p>
+        </div>
     <form>        
 
-        <!-- heading -->
-        <h1>login form</h1>
-
         <!-- main form wrapper -->
-         <div>
+         <div class="main-form">
             <!-- Mobile/Email input -->
-             <input type="text"
-             placeholder="mobile/Email">
+             <label for="email">Email address</label>
+             <input type="email"
+             placeholder="Enter your email">
 
+             <label for="password">Password</label>
              <input type="password"
-             placeholder="password">
-
+             placeholder="Enter password">
              <a href="#">Forgot Password</a>
-         </div>
 
-         <div>
+        </div>
+
+        <div class="bottom-form">
+             
+             <span>
+                <input type="checkbox" name="" id="agree">
+                <label for="agree">Remember for 30 days</label>
+             </span>
+             
+             <button class="login-button">Login</button>
+        </div> 
+
+
+         <div class="other-login">
             <!-- other login options -->
              <p>or login with</p>
              
