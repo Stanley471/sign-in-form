@@ -1,65 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="/style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
     <div class="container">
-        <div class="logo">
-            <img src="/images/leaf.jpeg" alt="logo">
-        </div>
+      <div class="logo">
+        <img src="/images/leaf.jpeg" alt="logo" />
+      </div>
 
-    <!-- heading -->
-     <div>
+      <!-- heading -->
+      <div>
         <div class="heading">
-            <h1>Welcome back!</h1>
-            <p>Enter your Credentials to access your account</p>
+          <h1>Welcome back!</h1>
+          <p>Enter your Credentials to access your account</p>
         </div>
-    <form>        
-
-        <!-- main form wrapper -->
-         <div class="main-form">
+        <form id="form">
+          <!-- main form wrapper -->
+          <div class="main-form">
             <!-- Mobile/Email input -->
-             <label for="email">Email address</label>
-             <input type="email"
-             placeholder="Enter your email">
+            <label for="email">Email address</label>
+            <input type="email" placeholder="Enter your email" id="email" />
 
-             <label for="password">Password</label>
-             <input type="password"
-             placeholder="Enter password">
-             <a href="#">Forgot Password</a>
+            <!-- Password input -->
+            <label for="password">Password</label>
+            <input type="password" placeholder="Enter password" id="password" />
+            <a href="#">Forgot Password</a>
+          </div>
 
-        </div>
+          <div class="bottom-form">
+            <span>
+              <input type="checkbox" name="" id="agree" />
+              <label for="agree">Remember for 30 days</label>
+            </span>
 
-        <div class="bottom-form">
-             
-             <span>
-                <input type="checkbox" name="" id="agree">
-                <label for="agree">Remember for 30 days</label>
-             </span>
-             
-             <button class="login-button">Login</button>
-        </div> 
+            <button class="login-button">Login</button>
+          </div>
 
-
-         <div class="other-login">
+          <div class="other-login">
             <!-- other login options -->
-             <p>or</p>
-             
-             <div class="social-links">
-         <button>facebook</button>
-         <button>instagram</button>
-             </div>
-         </div>
+            <p>or</p>
 
-         <!-- sign up opton -->
-          <p>Don't have an account <a href="#">sign up now
-          </a></p>      
-    </form>
-     </div>
+            <div class="social-links">
+              <button>facebook</button>
+              <button>instagram</button>
+            </div>
+          </div>
+
+          <!-- sign up opton -->
+          <p>Don't have an account <a href="#">sign up now </a></p>
+        </form>
+      </div>
     </div>
-</body>
+
+    <p id="result"></p>
+    <script src="script.js"></script>
+  </body>
 </html>
